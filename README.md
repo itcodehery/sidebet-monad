@@ -1,3 +1,9 @@
+# "Turn trash talk into real stakes." 
+
+Drop a `/sidebet` in your group chat — settle it with crypto.
+No spreadsheets. No Discord mods. Just pure, social speculation — on-chain and on demand.
+
+
 # Sidebets Telegram Bot
 
 A Telegram bot for creating and participating in prediction markets on Monad blockchain.
