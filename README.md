@@ -1,3 +1,6 @@
+## Win for the Books!
+Sidebet-Monad won the **third prize** at the second **Monad Blitz, Bangalore Hackathon** organised by the Monad Foundation.
+
 # "Turn trash talk into real stakes." 
 
 Drop a `/sidebet` in your group chat — settle it with crypto.
